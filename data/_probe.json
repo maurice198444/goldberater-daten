@@ -73,7 +73,7 @@
     "quantity": 1,
     "time_left": "LONG"
    },
-   "... 169848 Eintraege"
+   "... 203883 Eintraege"
   ],
   "id": 110,
   "name": "Auktionshaus der Allianz",
@@ -92,24 +92,24 @@
   },
   "auctions": [
    {
-    "id": 700930020,
-    "item": {
-     "id": 6530
-    },
-    "quantity": 2,
-    "unit_price": 84,
-    "time_left": "LONG"
-   },
-   {
     "id": 702353003,
     "item": {
      "id": 6530
     },
     "quantity": 2,
     "unit_price": 34,
+    "time_left": "SHORT"
+   },
+   {
+    "id": 705455398,
+    "item": {
+     "id": 10514
+    },
+    "quantity": 60,
+    "unit_price": 1756,
     "time_left": "LONG"
    },
-   "... 123305 Eintraege"
+   "... 144166 Eintraege"
   ]
  }
 }
