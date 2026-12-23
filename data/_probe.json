@@ -68,9 +68,9 @@
     },
     "buyout": 109,
     "quantity": 1,
-    "time_left": "VERY_LONG"
+    "time_left": "LONG"
    },
-   "... 121166 Eintraege"
+   "... 184985 Eintraege"
   ],
   "id": 110,
   "name": "Auktionshaus der Allianz",
@@ -89,24 +89,24 @@
   },
   "auctions": [
    {
-    "id": 780984922,
+    "id": 780780670,
     "item": {
-     "id": 248689
+     "id": 277485
     },
-    "quantity": 250,
-    "unit_price": 34,
-    "time_left": "MEDIUM"
-   },
-   {
-    "id": 769924320,
-    "item": {
-     "id": 3829
-    },
-    "quantity": 98,
-    "unit_price": 2447,
+    "quantity": 1,
+    "unit_price": 339,
     "time_left": "LONG"
    },
-   "... 80446 Eintraege"
+   {
+    "id": 778072450,
+    "item": {
+     "id": 248697
+    },
+    "quantity": 1,
+    "unit_price": 25,
+    "time_left": "LONG"
+   },
+   "... 135793 Eintraege"
   ]
  }
 }
