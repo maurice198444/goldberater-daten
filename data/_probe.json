@@ -53,34 +53,31 @@
   },
   "auctions": [
    {
-    "id": 871448688,
+    "id": 890029987,
     "item": {
-     "id": 16717,
+     "id": 264037
+    },
+    "buyout": 598,
+    "quantity": 1,
+    "time_left": "VERY_LONG"
+   },
+   {
+    "id": 878896122,
+    "item": {
+     "id": 3045,
      "context": 1,
      "modifiers": [
       {
        "type": 28,
-       "value": 5251
+       "value": 5242
       }
      ]
     },
-    "buyout": 89950,
+    "buyout": 1725,
     "quantity": 1,
-    "time_left": "SHORT"
+    "time_left": "LONG"
    },
-   {
-    "id": 871448701,
-    "item": {
-     "id": 14333,
-     "bonus_lists": [
-      12747
-     ]
-    },
-    "buyout": 223684,
-    "quantity": 1,
-    "time_left": "SHORT"
-   },
-   "... 219322 Eintraege"
+   "... 176989 Eintraege"
   ],
   "id": 110,
   "name": "Auktionshaus der Allianz",
@@ -99,24 +96,24 @@
   },
   "auctions": [
    {
-    "id": 871449164,
+    "id": 875815194,
     "item": {
-     "id": 8838
+     "id": 729
     },
-    "quantity": 6,
-    "unit_price": 1480,
-    "time_left": "SHORT"
+    "quantity": 4,
+    "unit_price": 99,
+    "time_left": "LONG"
    },
    {
-    "id": 871450230,
+    "id": 888218848,
     "item": {
-     "id": 2290
+     "id": 279945
     },
-    "quantity": 1,
-    "unit_price": 288,
-    "time_left": "SHORT"
+    "quantity": 2,
+    "unit_price": 24980,
+    "time_left": "LONG"
    },
-   "... 138632 Eintraege"
+   "... 118972 Eintraege"
   ]
  }
 }
