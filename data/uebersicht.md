@@ -1,14 +1,14 @@
 # Auktionshaeuser EU
 
-Stand: 31.12.2026 22:36 UTC
+Stand: 01.01.2027 03:43 UTC
 
 Tiefstpreise pro Stueck. Vergleiche sie im Spiel mit deinem Auktionshaus.
 
 | Haus-Nr. | Name | Auktionen | Items | Leinenstoff | Wollstoff | Kupfererz | Leichtes Leder |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 110 | Auktionshaus der Allianz | 242505 | 7542 | 16k | 1s 58k | 1s 94k | 61k |
-| 111 | Auktionshaus der Allianz | 275539 | 7566 | 22k | 1s 18k | 1s 10k | 34k |
-| 113 | Auktionshaus der Horde | 264036 | 7507 | 18k | 2s | 2s 90k | 69k |
-| 114 | Auktionshaus der Horde | 272877 | 7430 | 21k | 1s 39k | 2s 47k | 29k |
-| 116 | Auktionshaus der Schwarzmeerräuber | 30886 | 4003 | 2s 39k | 2s 15k | 2s 90k | 70k |
-| 117 | Auktionshaus der Schwarzmeerräuber | 45631 | 4730 | 24k | 1s 54k | 1s 88k | 50k |
+| 110 | Auktionshaus der Allianz | 195273 | 7466 | 20k | 1s 54k | 2s 5k | 48k |
+| 111 | Auktionshaus der Allianz | 220098 | 7511 | 20k | 1s 17k | 1s 21k | 40k |
+| 113 | Auktionshaus der Horde | 205132 | 7413 | 49k | 19k | 2s 89k | 50k |
+| 114 | Auktionshaus der Horde | 216041 | 7372 | 20k | 1s 68k | 1s 70k | 28k |
+| 116 | Auktionshaus der Schwarzmeerräuber | 22851 | 3505 | 22k | 2s | 2s 88k | 97k |
+| 117 | Auktionshaus der Schwarzmeerräuber | 33375 | 4299 | 20k | 1s 58k | 1s 82k | 48k |
